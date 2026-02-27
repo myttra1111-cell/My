@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Chúc Mừng 8/3</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            text-align: center;
+        }
+
+        header {
+            background-color: #ff4d6d;
+            color: white;
+            padding: 25px;
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        h2 {
+            color: #c9184a;
+        }
+
+        p {
+            font-size: 18px;
+            width: 70%;
+            margin: auto;
+            line-height: 1.6;
+        }
+
+        img {
+            width: 300px;
+            border-radius: 20px;
+            margin: 15px;
+            box-shadow: 0 0 15px gray;
+        }
+
+        .gallery {
+            margin-top: 20px;
+        }
+
+        iframe {
+            margin-top: 20px;
+            border-radius: 15px;
+        }
+
+        video {
+            margin-top: 20px;
+            border-radius: 15px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            font-size: 18px;
+            background-color: #ff4d6d;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #c9184a;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding: 15px;
+            background-color: #ff758f;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    🌸 CHÚC MỪNG NGÀY QUỐC TẾ PHỤ NỮ 8/3 🌸
+</header>
+
+<div class="content">
+    <h2>Gửi đến những người phụ nữ tuyệt vời 💖</h2>
+
+    <p>
+        Nhân ngày 8/3, xin gửi những lời chúc tốt đẹp nhất đến mẹ, cô giáo 
+        và tất cả phụ nữ. Chúc luôn xinh đẹp, hạnh phúc và thành công!
+    </p>
+
+    <!-- HÌNH ẢNH -->
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d" alt="Hoa hồng">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946" alt="Hoa đẹp">
+    </div>
+
+    <!-- VIDEO MP4 (đặt file cùng thư mục) -->
+    <h2>Video 8/3</h2>
+
+    <video width="500" controls>
+        <source src="video.mp4" type="video/mp4">
+        Trình duyệt không hỗ trợ video.
+    </video>
+
+    <br>
+
+    <button onclick="hienThiLoiChuc()">Nhấn để nhận lời chúc 🎁</button>
+    <p id="loichuc"></p>
+
+</div>
+
+<footer>
+    © 2026 - Thiết kế bởi Bạn 💕
+</footer>
+
+<script>
+    function hienThiLoiChuc() {
+        document.getElementById("loichuc").innerHTML =
+        "🌷 Chúc bạn luôn rạng rỡ như hoa và tràn đầy yêu thương! (ký My mít ướt)🌷";
+    }
+</script>
+
+</body>
+</html>
